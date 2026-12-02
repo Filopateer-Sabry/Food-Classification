@@ -67,5 +67,3 @@ to exit the program.
 Notes
 The detection is based primarily on the color of the fruit in the camera image. Therefore, lighting conditions, background colors, camera quality, and the appearance of the fruit can affect the detection results.
 
-Author
-Filopateer Sabry
